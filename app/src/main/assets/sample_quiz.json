@@ -1,0 +1,47 @@
+[
+  {
+    "text": "What is the declarative UI toolkit for modern Android development?",
+    "type": "MCQ",
+    "options": [
+      "XML Layouts",
+      "Jetpack Compose",
+      "Flutter",
+      "React Native"
+    ],
+    "correctAnswer": "Jetpack Compose"
+  },
+  {
+    "text": "Which component in Android Architecture is responsible for holding and managing UI-related data in a lifecycle-conscious way?",
+    "type": "MCQ",
+    "options": [
+      "Service",
+      "BroadcastReceiver",
+      "ViewModel",
+      "ContentProvider"
+    ],
+    "correctAnswer": "ViewModel"
+  },
+  {
+    "text": "The primary database abstraction library provided by Android Jetpack is named ____.",
+    "type": "FILL_BLANK",
+    "options": [],
+    "correctAnswer": "Room"
+  },
+  {
+    "text": "In Kotlin Coroutines, which hot stream is commonly used to hold and emit the current UI state?",
+    "type": "MCQ",
+    "options": [
+      "SharedFlow",
+      "StateFlow",
+      "Channel",
+      "LiveData"
+    ],
+    "correctAnswer": "StateFlow"
+  },
+  {
+    "text": "Android applications compile Kotlin and Java code into bytecode executed by the ____ runtime.",
+    "type": "FILL_BLANK",
+    "options": [],
+    "correctAnswer": "ART"
+  }
+]
